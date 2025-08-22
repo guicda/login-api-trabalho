@@ -12,7 +12,7 @@ describe('POST /api/login', () => { // Atualiza a descrição para refletir o pr
     // Antes de cada teste, criamos um stub para o método login do authService
     // Isso garante que estamos testando APENAS o controller e não a lógica interna do service
     authServiceLoginStub = sinon.stub(authService, 'login');
-  });
+  });it
 
   afterEach(() => {
     // Depois de cada teste, restauramos o método original para não afetar outros testes
